@@ -1,0 +1,1 @@
+- Average time to close an issue
